@@ -1,7 +1,4 @@
 # ARGOS
-este es un proyecto algo básico escrito en phyton, solo es un gestionador de IP conectadas a tu red wifi o housepot esto está en veta y si tienen sugerencias díganmelas :)
-
-# ARGOS
 
 Monitor sencillo en Python para detectar cambios de hosts activos en una red local o hotspot usando Nmap y listas de control (`whitelist.txt` y `blacklist.txt`).
 
